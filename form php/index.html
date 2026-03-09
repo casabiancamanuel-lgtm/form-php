@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <title>Modulo iscrizione laboratorio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="styles.css">
+  
+  </head>
+<body>
+  <h1>Iscrizione laboratorio</h1>
+  <form action="index.php" method="post" >
+    
+      
+        <p>Nome:</p>
+        <input type="text" name="nome">
+      
+
+    
+        <p>Cognome:</p>
+        <input type="text" name="cognome">
+      
+    
+    
+      
+        <p>Classe:</p>
+        <select name="classe" >
+        <option value="3A">3A</option>
+        <option value="3B">3B</option>
+        <option value="4A">4A</option>
+        <option value="4B">4B</option>
+        <option value="5A">5A</option>
+        <option value="5B">5B</option>
+        </select>
+      
+    
+    
+      
+        <p>Email scolastica:</p>
+        <input type="email" name="email">
+      
+
+    <p>
+      Laboratorio scelto:<br>
+
+      <input type="radio" name="laboratorio" value="Robotica"> Robotica
+      <input type="radio" name="laboratorio" value="Informatica"> Informatica
+      <input type="radio" name="laboratorio" value="Fisica"> Fisica
+    </p>
+
+    <p>Livello di interesse:
+        <input type="range" name="interesse" min="1" max="10">
+      
+    </p>
+    <p>
+      Servizi richiesti:<br>
+      <input type="checkbox" name="servizi" value="materiale"> Materiale Digitale
+      <input type="checkbox" name="servizi" value="tutoraggio"> Tutoraggio
+      <input type="checkbox" name="servizi" value="attestato"> Attestato Finale
+    </p>
+    
+      <br>
+        Messaggio motivazionale:<br>
+        <textarea name="messaggio" rows="4" cols="40"></textarea>
+      
+    
+    <br>
+      <button type="submit">Invia</button>
+    
+  </form>
+</body>
+</html>
